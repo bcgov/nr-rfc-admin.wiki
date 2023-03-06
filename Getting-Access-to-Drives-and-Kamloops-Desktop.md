@@ -1,4 +1,4 @@
-# Drives
+# Drive Access
 
 For new employees, access to relevant drives may have been already requested for you prior to your start date. For anyone needing to request access to drives: 
 * Go to the NRM IT portal (https://apps.nrs.gov.bc.ca/int/jira/servicedesk/customer/portal/1) -> **Account & Access** -> **Shared Drive Access & Management**. Specify that you need read AND write access to the drives you're requesting. 
