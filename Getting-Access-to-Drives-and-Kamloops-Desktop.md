@@ -7,9 +7,9 @@ Once you have access, you can map your network drives on your laptop and on your
 * Go to File Explorer, right click **This PC**, click **Map network drive...**, select the drive to map to (ex. G:, V:), type in the folder path, **Browse**, and it should connect if you have access. 
 
 ## Relevant Drives 
-* G: \\sfp.idir.bcgov\s164\S63101\Watershare\RFC
-* V: \\drain.dmz\shared
-* Z: \\sewer.dmz\shared
+* G: \\\sfp.idir.bcgov\s164\S63101\Watershare\RFC
+* V: \\\drain.dmz\shared
+* Z: \\\sewer.dmz\shared
 
 # Kamloops Desktop
 
